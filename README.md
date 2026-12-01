@@ -1,35 +1,29 @@
-<!-- Header with anime banner -->
 <p align="center">
-  <img src="banner.jpg" alt="Xhinvier's Banner" width="100%">
+  <img src="assets/generated/hero.svg" alt="Xhinvier · Jansen Moral · AI Solutions Engineer at Embiggen X" width="100%">
 </p>
 
 <div align="center">
-  
-  # ✨ Xhinvier ✨
-  
-  <p align="center">
-    <em>Software Engineer | AI Solutions Engineer | AI/ML Developer</em>
-  </p>
-  
-  [![Visitors](https://komarev.com/ghpvc/?username=xhinvier07&label=Visitors&color=blue&style=for-the-badge)](https://github.com/xhinvier07)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&style=for-the-badge&color=3da37a&labelColor=1a1b27)](https://www.linkedin.com/in/xhinvier/)
+
+  [![Visitors](https://komarev.com/ghpvc/?username=xhinvier07&label=Visitors&color=70a5fd&style=for-the-badge)](https://github.com/shin-embiggen)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-xhinvier.vercel.app-bf91f3?style=for-the-badge&labelColor=1a1b27)](https://xhinvier.vercel.app)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-38bdae?logo=linkedin&style=for-the-badge&labelColor=1a1b27)](https://www.linkedin.com/in/xhinvier/)
   [![MyAnimeList](https://img.shields.io/badge/MyAnimeList-xhinvier-2d8bcf?logo=myanimelist&style=for-the-badge&labelColor=1a1b27)](https://myanimelist.net/profile/xhinvier)
 
 </div>
 
 <br>
 
-<!-- About Section -->
 <table align="center">
   <tr>
     <td>
-      <img align="right" src="profile.gif" height="250" width="200" alt="profile animation" style="border: 3px solid #4d9fff; border-radius: 15px; box-shadow: 0 0 15px 5px rgba(77, 159, 255, 0.7);">
+      <img align="right" src="profile.gif" height="250" width="200" alt="profile animation">
     </td>
     <td>
-    <h3>💫 About Me</h3>
+      <h3>💫 About Me</h3>
       <ul>
         <li>💼 AI Solutions Engineer @ <strong>Embiggen X</strong></li>
-        <li>🌱 Exploring artificial intelligence and machine learning</li>
+        <li>🤖 Building AI agents, computer-vision systems and the full-stack platforms around them</li>
+        <li>⚡ From first prototype to production: discovery, build, deploy</li>
         <li>🎹 Piano player in my free time</li>
         <li>🎨 Anime enthusiast</li>
         <li>📫 Reach me: <strong>jansenmoral@gmail.com</strong></li>
@@ -39,10 +33,171 @@
 </table>
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="">
 </div>
 
-## 🐍 Commits
+## 🛠️ Tech Stack
+
+<div align="center">
+  <h3>🤖 AI &amp; Agents</h3>
+<table>
+  <tr>
+    <td align="center" width="96"><img src="assets/icons/claude.svg" alt="" width="48" height="48"><br><sub>Claude API</sub></td>
+    <td align="center" width="96"><img src="assets/icons/anthropic.svg" alt="" width="48" height="48"><br><sub>Agent SDK</sub></td>
+    <td align="center" width="96"><img src="assets/icons/modelcontextprotocol.svg" alt="" width="48" height="48"><br><sub>MCP</sub></td>
+    <td align="center" width="96"><img src="assets/icons/openai.svg" alt="" width="48" height="48"><br><sub>OpenAI</sub></td>
+    <td align="center" width="96"><img src="assets/icons/googlegemini.svg" alt="" width="48" height="48"><br><sub>Gemini</sub></td>
+    <td align="center" width="96"><img src="assets/icons/ollama.svg" alt="" width="48" height="48"><br><sub>Ollama</sub></td>
+    <td align="center" width="96"><img src="assets/icons/huggingface.svg" alt="" width="48" height="48"><br><sub>Hugging Face</sub></td>
+  </tr>
+</table>
+</div>
+
+<div align="center">
+  <h3>👁️ Machine Learning &amp; Computer Vision</h3>
+<table>
+  <tr>
+    <td align="center" width="96"><img src="assets/icons/py.svg" alt="" width="48" height="48"><br><sub>Python</sub></td>
+    <td align="center" width="96"><img src="assets/icons/pytorch.svg" alt="" width="48" height="48"><br><sub>PyTorch</sub></td>
+    <td align="center" width="96"><img src="assets/icons/ultralytics.svg" alt="" width="48" height="48"><br><sub>YOLO</sub></td>
+    <td align="center" width="96"><img src="assets/icons/roboflow.svg" alt="" width="48" height="48"><br><sub>RF-DETR</sub></td>
+    <td align="center" width="96"><img src="assets/icons/opencv.svg" alt="" width="48" height="48"><br><sub>OpenCV</sub></td>
+    <td align="center" width="96"><img src="assets/icons/onnx.svg" alt="" width="48" height="48"><br><sub>ONNX Runtime</sub></td>
+    <td align="center" width="96"><img src="assets/icons/numpy.svg" alt="" width="48" height="48"><br><sub>NumPy</sub></td>
+  </tr>
+</table>
+</div>
+
+<div align="center">
+  <h3>⚙️ Backend</h3>
+<table>
+  <tr>
+    <td align="center" width="96"><img src="assets/icons/ts.svg" alt="" width="48" height="48"><br><sub>TypeScript</sub></td>
+    <td align="center" width="96"><img src="assets/icons/nestjs.svg" alt="" width="48" height="48"><br><sub>NestJS</sub></td>
+    <td align="center" width="96"><img src="assets/icons/nodejs.svg" alt="" width="48" height="48"><br><sub>Node.js</sub></td>
+    <td align="center" width="96"><img src="assets/icons/fastapi.svg" alt="" width="48" height="48"><br><sub>FastAPI</sub></td>
+    <td align="center" width="96"><img src="assets/icons/hono.svg" alt="" width="48" height="48"><br><sub>Hono</sub></td>
+    <td align="center" width="96"><img src="assets/icons/dotnet.svg" alt="" width="48" height="48"><br><sub>.NET</sub></td>
+    <td align="center" width="96"><img src="assets/icons/cs.svg" alt="" width="48" height="48"><br><sub>C#</sub></td>
+  </tr>
+</table>
+</div>
+
+<div align="center">
+  <h3>🎨 Frontend &amp; 3D</h3>
+<table>
+  <tr>
+    <td align="center" width="96"><img src="assets/icons/react.svg" alt="" width="48" height="48"><br><sub>React</sub></td>
+    <td align="center" width="96"><img src="assets/icons/nextjs.svg" alt="" width="48" height="48"><br><sub>Next.js</sub></td>
+    <td align="center" width="96"><img src="assets/icons/astro.svg" alt="" width="48" height="48"><br><sub>Astro</sub></td>
+    <td align="center" width="96"><img src="assets/icons/vite.svg" alt="" width="48" height="48"><br><sub>Vite</sub></td>
+    <td align="center" width="96"><img src="assets/icons/tailwind.svg" alt="" width="48" height="48"><br><sub>Tailwind</sub></td>
+    <td align="center" width="96"><img src="assets/icons/mantine.svg" alt="" width="48" height="48"><br><sub>Mantine</sub></td>
+    <td align="center" width="96"><img src="assets/icons/threejs.svg" alt="" width="48" height="48"><br><sub>Three.js</sub></td>
+    <td align="center" width="96"><img src="assets/icons/electron.svg" alt="" width="48" height="48"><br><sub>Electron</sub></td>
+  </tr>
+</table>
+</div>
+
+<div align="center">
+  <h3>🗄️ Data</h3>
+<table>
+  <tr>
+    <td align="center" width="96"><img src="assets/icons/postgres.svg" alt="" width="48" height="48"><br><sub>PostgreSQL</sub></td>
+    <td align="center" width="96"><img src="assets/icons/mongodb.svg" alt="" width="48" height="48"><br><sub>MongoDB</sub></td>
+    <td align="center" width="96"><img src="assets/icons/redis.svg" alt="" width="48" height="48"><br><sub>Redis</sub></td>
+    <td align="center" width="96"><img src="assets/icons/supabase.svg" alt="" width="48" height="48"><br><sub>Supabase</sub></td>
+    <td align="center" width="96"><img src="assets/icons/prisma.svg" alt="" width="48" height="48"><br><sub>Prisma</sub></td>
+    <td align="center" width="96"><img src="assets/icons/drizzle.svg" alt="" width="48" height="48"><br><sub>Drizzle</sub></td>
+    <td align="center" width="96"><img src="assets/icons/typeorm.svg" alt="" width="48" height="48"><br><sub>TypeORM</sub></td>
+  </tr>
+</table>
+</div>
+
+<div align="center">
+  <h3>☁️ Infrastructure &amp; Testing</h3>
+<table>
+  <tr>
+    <td align="center" width="96"><img src="assets/icons/docker.svg" alt="" width="48" height="48"><br><sub>Docker</sub></td>
+    <td align="center" width="96"><img src="assets/icons/kubernetes.svg" alt="" width="48" height="48"><br><sub>Kubernetes</sub></td>
+    <td align="center" width="96"><img src="assets/icons/azure.svg" alt="" width="48" height="48"><br><sub>Azure</sub></td>
+    <td align="center" width="96"><img src="assets/icons/aws.svg" alt="" width="48" height="48"><br><sub>AWS</sub></td>
+    <td align="center" width="96"><img src="assets/icons/terraform.svg" alt="" width="48" height="48"><br><sub>Terraform</sub></td>
+    <td align="center" width="96"><img src="assets/icons/githubactions.svg" alt="" width="48" height="48"><br><sub>Actions</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="assets/icons/turborepo.svg" alt="" width="48" height="48"><br><sub>Turborepo</sub></td>
+    <td align="center" width="96"><img src="assets/icons/caddy.svg" alt="" width="48" height="48"><br><sub>Caddy</sub></td>
+    <td align="center" width="96"><img src="assets/icons/playwright.svg" alt="" width="48" height="48"><br><sub>Playwright</sub></td>
+    <td align="center" width="96"><img src="assets/icons/vitest.svg" alt="" width="48" height="48"><br><sub>Vitest</sub></td>
+    <td align="center" width="96"><img src="assets/icons/jest.svg" alt="" width="48" height="48"><br><sub>Jest</sub></td>
+    <td align="center" width="96"><img src="assets/icons/vercel.svg" alt="" width="48" height="48"><br><sub>Vercel</sub></td>
+  </tr>
+</table>
+</div>
+
+<div align="center">
+  <h3>🧰 Tools &amp; Creative</h3>
+<table>
+  <tr>
+    <td align="center" width="96"><img src="assets/icons/cursor.svg" alt="" width="48" height="48"><br><sub>Cursor</sub></td>
+    <td align="center" width="96"><img src="assets/icons/vscode.svg" alt="" width="48" height="48"><br><sub>VS Code</sub></td>
+    <td align="center" width="96"><img src="assets/icons/linear.svg" alt="" width="48" height="48"><br><sub>Linear</sub></td>
+    <td align="center" width="96"><img src="assets/icons/figma.svg" alt="" width="48" height="48"><br><sub>Figma</sub></td>
+    <td align="center" width="96"><img src="assets/icons/framer.svg" alt="" width="48" height="48"><br><sub>Framer</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="assets/icons/canva.svg" alt="" width="48" height="48"><br><sub>Canva</sub></td>
+    <td align="center" width="96"><img src="assets/icons/ps.svg" alt="" width="48" height="48"><br><sub>Photoshop</sub></td>
+    <td align="center" width="96"><img src="assets/icons/pr.svg" alt="" width="48" height="48"><br><sub>Premiere</sub></td>
+    <td align="center" width="96"><img src="assets/icons/au.svg" alt="" width="48" height="48"><br><sub>Audition</sub></td>
+    <td align="center" width="96"><img src="assets/icons/adobelightroom.svg" alt="" width="48" height="48"><br><sub>Lightroom</sub></td>
+  </tr>
+</table>
+</div>
+
+<details>
+<summary><h3>🗃️ Also worked with</h3></summary>
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="96"><img src="assets/icons/flask.svg" alt="" width="48" height="48"><br><sub>Flask</sub></td>
+    <td align="center" width="96"><img src="assets/icons/tensorflow.svg" alt="" width="48" height="48"><br><sub>TensorFlow</sub></td>
+    <td align="center" width="96"><img src="assets/icons/pandas.svg" alt="" width="48" height="48"><br><sub>Pandas</sub></td>
+    <td align="center" width="96"><img src="assets/icons/flutter.svg" alt="" width="48" height="48"><br><sub>Flutter</sub></td>
+    <td align="center" width="96"><img src="assets/icons/dart.svg" alt="" width="48" height="48"><br><sub>Dart</sub></td>
+    <td align="center" width="96"><img src="assets/icons/androidstudio.svg" alt="" width="48" height="48"><br><sub>Android</sub></td>
+    <td align="center" width="96"><img src="assets/icons/js.svg" alt="" width="48" height="48"><br><sub>JavaScript</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="assets/icons/html.svg" alt="" width="48" height="48"><br><sub>HTML</sub></td>
+    <td align="center" width="96"><img src="assets/icons/css.svg" alt="" width="48" height="48"><br><sub>CSS</sub></td>
+    <td align="center" width="96"><img src="assets/icons/bootstrap.svg" alt="" width="48" height="48"><br><sub>Bootstrap</sub></td>
+    <td align="center" width="96"><img src="assets/icons/jquery.svg" alt="" width="48" height="48"><br><sub>jQuery</sub></td>
+    <td align="center" width="96"><img src="assets/icons/visualstudio.svg" alt="" width="48" height="48"><br><sub>Visual Studio</sub></td>
+    <td align="center" width="96"><img src="assets/icons/pycharm.svg" alt="" width="48" height="48"><br><sub>PyCharm</sub></td>
+  </tr>
+</table>
+</div>
+</details>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="">
+</div>
+
+## 📊 Contributions
+
+<div align="center">
+  <img src="assets/generated/skyline.svg" alt="3D skyline of my contributions, one tower per day" width="100%">
+</div>
+
+<br>
+
+<div align="center">
+  <img src="assets/generated/activity.svg" alt="Contributions per day over the last 31 days" width="100%">
+</div>
+
+<br>
 
 <div align="center">
   <picture>
@@ -53,335 +208,31 @@
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shin-embiggen&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&area_color=bf91f3&hide_border=true&radius=8&custom_title=Shin's+Contribution+Graph" alt="Contribution Graph" />
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-
-## 🛠️ My Tech Stack
-<div align="center">
-  <h3>💎 Personal Favorites</h3>
-</div>
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65">
-        <br>Python
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65">
-        <br>React
-      </td>
-      <td align="center" width="96">
-        <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" width="65" height="65">
-        <br>PyTorch
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=supabase" alt="Supabase" width="65" height="65">
-        <br>Supabase
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=flask" alt="Flask" width="65" height="65">
-        <br>Flask
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=tailwind" alt="TailwindCSS" width="65" height="65">
-        <br>Tailwind
-      </td>
-      <td align="center" width="96">
-        <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="HuggingFace" width="65" height="65">
-        <br>HuggingFace
-      </td>
-      <td align="center" width="96">
-        <img src="https://d3js.org/logo.svg" alt="D3.js" width="65" height="65">
-        <br>D3.js
-      </td>
-      <td align="center" width="96">
-        <img src="https://www.vectorlogo.zone/logos/google_maps/google_maps-icon.svg" alt="Google Maps API" width="65" height="65">
-        <br>Maps API
-      </td>
-      <td align="center" width="96">
-        <img src="https://www.vectorlogo.zone/logos/vercel/vercel-icon.svg" alt="Vercel" width="65" height="65">
-        <br>Vercel
-      </td>
-    </tr>
-  </table>
-</div>
-
-<details>
-<summary><h3>💻 Programming Languages</h3></summary>
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65">
-        <br>Python
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="65" height="65">
-        <br>C++
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65">
-        <br>JavaScript
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="65" height="65">
-        <br>Java
-      </td>
-        <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/swift-icon.svg" alt="Swift" width="65" height="65">
-        <br>Swift
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="SQL" width="65" height="65">
-        <br>SQL
-      </td>
-      <td align="center" width="96">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="65" height="65">
-        <br>PHP
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="VB.NET" width="65" height="65">
-        <br>C#
-      </td>
-    </tr>
-  </table>
-</div>
-</details>
-
-<details>
-<summary><h3>🎨 Frontend Development</h3></summary>
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65">
-        <br>React
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65">
-        <br>JavaScript
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=html" alt="HTML" width="65" height="65">
-        <br>HTML
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=css" alt="CSS" width="65" height="65">
-        <br>CSS
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind" width="65" height="65">
-        <br>Tailwind
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" width="65" height="65">
-        <br>Bootstrap
-      </td>
-      <td align="center" width="96">
-        <img src="https://cdn.worldvectorlogo.com/logos/jquery-4.svg" alt="jQuery" width="65" height="65">
-        <br>jQuery
-      </td>
-      <td align="center" width="96"></td>
-      <td align="center" width="96"></td>
-      <td align="center" width="96"></td>
-    </tr>
-  </table>
-</div>
-</details>
-
-<details>
-<summary><h3>🔧 Backend Development</h3></summary>
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="65" height="65">
-        <br>Node.js
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=flask" alt="Flask" width="65" height="65">
-        <br>Flask
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=dotnet" alt="ASP.NET" width="65" height="65">
-        <br>ASP.NET
-      </td>
-    </tr>
-  </table>
-</div>
-</details>
-
-<details>
-<summary><h3>📱 Mobile App Development</h3></summary>
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" width="65" height="65">
-        <br>Android
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" width="65" height="65">
-        <br>Flutter
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=dart" alt="Dart" width="65" height="65">
-        <br>Dart
-      </td>
-    </tr>
-  </table>
-</div>
-</details>
-
-<details>
-<summary><h3>🤖 AI / ML</h3></summary>
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" width="65" height="65">
-        <br>PyTorch
-      </td>
-      <td align="center" width="96">
-        <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" width="65" height="65">
-        <br>TensorFlow
-      </td>
-      <td align="center" width="96">
-        <img src="https://opencv.org/wp-content/uploads/2020/07/OpenCV_logo_no_text-1.png" alt="OpenCV" width="65" height="65">
-        <br>OpenCV
-      </td>
-      <td align="center" width="96">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="65" height="65">
-        <br>Pandas
-      </td>
-    </tr>
-  </table>
-</div>
-</details>
-
-<details>
-<summary><h3>🧩 Frameworks</h3></summary>
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=electron" alt="Electron" width="65" height="65">
-        <br>Electron
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65">
-        <br>React
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" width="65" height="65">
-        <br>.NET
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=flask" alt="Flask" width="65" height="65">
-        <br>Flask
-      </td>
-    </tr>
-  </table>
-</div>
-</details>
-
-<details>
-<summary><h3>🎨 Software & Tools</h3></summary>
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=ps" alt="Photoshop" width="65" height="65">
-        <br>Photoshop
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=pr" alt="Premiere" width="65" height="65">
-        <br>Premiere
-      </td>
-      <td align="center" width="96">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Adobe_Audition_CC_icon_%282020%29.svg/512px-Adobe_Audition_CC_icon_%282020%29.svg.png" alt="Audition" width="65" height="65">
-        <br>Audition
-      </td>
-      <td align="center" width="96">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Adobe_Photoshop_Lightroom_CC_logo.svg/512px-Adobe_Photoshop_Lightroom_CC_logo.svg.png" alt="Lightroom" width="65" height="65">
-        <br>Lightroom
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=figma" alt="Figma" width="65" height="65">
-        <br>Figma
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="65" height="65">
-        <br>VS Code
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=visualstudio" alt="Visual Studio" width="65" height="65">
-        <br>Visual Studio
-      </td>
-      <td align="center" width="96">
-        <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" width="65" height="65">
-        <br>Arduino
-      </td>
-      <td align="center" width="96">
-        <img src="https://www.vectorlogo.zone/logos/canva/canva-icon.svg" alt="Canva" width="65" height="65">
-        <br>Canva
-      </td>
-      <td align="center" width="96">
-        <img src="https://framerusercontent.com/images/48ha9ZR9oZQGQ6gZ8YUfElP3T0A.png" alt="Framer" width="65" height="65">
-        <br>Framer
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/PyCharm_Icon.svg" alt="PyCharm" width="65" height="65">
-        <br>PyCharm
-      </td>
-      <td align="center" width="96">
-        <img src="https://cursor.sh/apple-touch-icon.png" alt="Cursor" width="65" height="65">
-        <br>Cursor
-      </td>
-      <td align="center" width="96"></td>
-      <td align="center" width="96"></td>
-    </tr>
-  </table>
-</div>
-</details>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="">
 </div>
 
 ## 🌐 Let's Connect
 
 <div align="center">
-  <a href="https://myanimelist.net/profile/xhinvier">
-    <img src="https://img.shields.io/badge/MyAnimeList-2E51A2?style=for-the-badge&logo=myanimelist&logoColor=white" alt="MyAnimeList"/>
+  <a href="https://www.linkedin.com/in/xhinvier/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://xhinvier.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://discord.com/users/744182253269155910">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
   </a>
-  <a href="https://linkedin.com/in/jansen-moral-a8a684288">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
   <a href="https://instagram.com/_shinnamon">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://myanimelist.net/profile/xhinvier">
+    <img src="https://img.shields.io/badge/MyAnimeList-2E51A2?style=for-the-badge&logo=myanimelist&logoColor=white" alt="MyAnimeList"/>
   </a>
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&animation=twinkling" />
+  <img src="assets/generated/footer.svg" alt="" width="100%">
 </div>

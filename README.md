@@ -28,7 +28,7 @@
     <td>
     <h3>💫 About Me</h3>
       <ul>
-        <li>💼 Jr. AI Solutions Engineer @ <strong>Embiggen X</strong></li>
+        <li>💼 AI Solutions Engineer @ <strong>Embiggen X</strong></li>
         <li>🌱 Exploring artificial intelligence and machine learning</li>
         <li>🎹 Piano player in my free time</li>
         <li>🎨 Anime enthusiast</li>
